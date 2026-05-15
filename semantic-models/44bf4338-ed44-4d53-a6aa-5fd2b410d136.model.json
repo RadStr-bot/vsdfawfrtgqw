@@ -1,0 +1,7 @@
+{
+  "type": "http://dataspecer.com/resources/local/semantic-model",
+  "modelId": "121535c5-f0f5-4ab1-9c23-92a42372c5f8",
+  "modelAlias": "fgv",
+  "baseIri": "https://example.com/vocabulary#",
+  "entities": {}
+}

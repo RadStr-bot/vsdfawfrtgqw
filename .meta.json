@@ -1,0 +1,19 @@
+{
+  "iri": "6993a10d-5f55-420a-8915-d62463a07f5b",
+  "projectIri": "a37aa3cd-4288-4088-ad50-b367a0f3baa8",
+  "types": [
+    "http://dataspecer.com/resources/local/package"
+  ],
+  "userMetadata": {
+    "label": {
+      "en": "fgv"
+    },
+    "description": {
+      "en": ""
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

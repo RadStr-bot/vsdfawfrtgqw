@@ -1,0 +1,19 @@
+{
+  "iri": "121535c5-f0f5-4ab1-9c23-92a42372c5f8",
+  "projectIri": "44bf4338-ed44-4d53-a6aa-5fd2b410d136",
+  "types": [
+    "http://dataspecer.com/resources/local/semantic-model"
+  ],
+  "userMetadata": {
+    "label": {
+      "en": "fgv"
+    },
+    "description": {
+      "en": "Semantic model for the vocabulary"
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}
